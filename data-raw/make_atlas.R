@@ -21,7 +21,8 @@ fsaverage5_dir <- file.path(fs_dir, "subjects", "fsaverage5")
 
 # ── Yeo 7 Networks ──────────────────────────────────────────────
 yeo7_annots <- file.path(
-  fsaverage5_dir, "label",
+  fsaverage5_dir,
+  "label",
   c("lh.Yeo2011_7Networks_N1000.annot", "rh.Yeo2011_7Networks_N1000.annot")
 )
 
@@ -29,18 +30,20 @@ yeo7 <- create_cortical_from_annotation(
   input_annot = yeo7_annots,
   atlas_name = "yeo7",
   output_dir = "data-raw",
-  tolerance = 0,
   skip_existing = TRUE,
   cleanup = FALSE
 ) |>
-  atlas_region_contextual("7Networks_0|Medial_Wall", "label")
+  atlas_region_contextual("7Networks_0|Medial_Wall", "label") |>
+  atlas_polish(keep = 0.4, pattern = context_pattern) |>
+  atlas_polish(keep = 0.1, exclude = context_pattern)
 
 print(yeo7)
 plot(yeo7)
 
 # ── Yeo 17 Networks ─────────────────────────────────────────────
 yeo17_annots <- file.path(
-  fsaverage5_dir, "label",
+  fsaverage5_dir,
+  "label",
   c("lh.Yeo2011_17Networks_N1000.annot", "rh.Yeo2011_17Networks_N1000.annot")
 )
 
@@ -48,11 +51,12 @@ yeo17 <- create_cortical_from_annotation(
   input_annot = yeo17_annots,
   atlas_name = "yeo17",
   output_dir = "data-raw",
-  tolerance = 0,
   skip_existing = TRUE,
   cleanup = FALSE
 ) |>
-  atlas_region_contextual("17Networks_0|Medial_Wall", "label")
+  atlas_region_contextual("17Networks_0|Medial_Wall", "label") |>
+  atlas_polish(keep = 0.4, pattern = context_pattern) |>
+  atlas_polish(keep = 0.1, exclude = context_pattern)
 
 print(yeo17)
 plot(yeo17)
@@ -61,6 +65,9 @@ plot(yeo17)
 .yeo7 <- yeo7
 .yeo17 <- yeo17
 usethis::use_data(
-  .yeo7, .yeo17,
-  overwrite = TRUE, compress = "xz", internal = TRUE
+  .yeo7,
+  .yeo17,
+  overwrite = TRUE,
+  compress = "xz",
+  internal = TRUE
 )
