@@ -1,4 +1,4 @@
-# ggsegYeo2011 2.0.3
+# ggsegYeo2011 3.0.0
 
 * `yeo7` and `yeo17` are rebuilt with the current ggseg.extra pipeline as S7
   `ggseg_atlas` objects; `region` now follows the label/region/display
