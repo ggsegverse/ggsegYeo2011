@@ -45,17 +45,17 @@ yeo7()
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (vertices)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>     hemi      region          label
-#> 1   left 7Networks_1 lh_7Networks_1
-#> 2   left 7Networks_2 lh_7Networks_2
-#> 3   left 7Networks_3 lh_7Networks_3
-#> 4   left 7Networks_4 lh_7Networks_4
-#> 5   left 7Networks_5 lh_7Networks_5
-#> 6   left 7Networks_6 lh_7Networks_6
-#> 7   left 7Networks_7 lh_7Networks_7
-#> 8  right 7Networks_1 rh_7Networks_1
-#> 9  right 7Networks_2 rh_7Networks_2
-#> 10 right 7Networks_3 rh_7Networks_3
+#>     hemi      region          label     display
+#> 1   left 7networks 1 lh_7Networks_1 7Networks_1
+#> 2   left 7networks 2 lh_7Networks_2 7Networks_2
+#> 3   left 7networks 3 lh_7Networks_3 7Networks_3
+#> 4   left 7networks 4 lh_7Networks_4 7Networks_4
+#> 5   left 7networks 5 lh_7Networks_5 7Networks_5
+#> 6   left 7networks 6 lh_7Networks_6 7Networks_6
+#> 7   left 7networks 7 lh_7Networks_7 7Networks_7
+#> 8  right 7networks 1 rh_7Networks_1 7Networks_1
+#> 9  right 7networks 2 rh_7Networks_2 7Networks_2
+#> 10 right 7networks 3 rh_7Networks_3 7Networks_3
 #> ... with 4 more rows
 plot(yeo7())
 ```

@@ -45,17 +45,17 @@ yeo17()
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (vertices)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>    hemi        region            label
-#> 1  left  17Networks_1  lh_17Networks_1
-#> 2  left  17Networks_2  lh_17Networks_2
-#> 3  left  17Networks_3  lh_17Networks_3
-#> 4  left  17Networks_4  lh_17Networks_4
-#> 5  left  17Networks_5  lh_17Networks_5
-#> 6  left  17Networks_6  lh_17Networks_6
-#> 7  left  17Networks_7  lh_17Networks_7
-#> 8  left  17Networks_8  lh_17Networks_8
-#> 9  left  17Networks_9  lh_17Networks_9
-#> 10 left 17Networks_10 lh_17Networks_10
+#>    hemi        region            label       display
+#> 1  left  17networks 1  lh_17Networks_1  17Networks_1
+#> 2  left  17networks 2  lh_17Networks_2  17Networks_2
+#> 3  left  17networks 3  lh_17Networks_3  17Networks_3
+#> 4  left  17networks 4  lh_17Networks_4  17Networks_4
+#> 5  left  17networks 5  lh_17Networks_5  17Networks_5
+#> 6  left  17networks 6  lh_17Networks_6  17Networks_6
+#> 7  left  17networks 7  lh_17Networks_7  17Networks_7
+#> 8  left  17networks 8  lh_17Networks_8  17Networks_8
+#> 9  left  17networks 9  lh_17Networks_9  17Networks_9
+#> 10 left 17networks 10 lh_17Networks_10 17Networks_10
 #> ... with 24 more rows
 plot(yeo17())
 ```
