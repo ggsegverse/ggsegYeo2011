@@ -29,11 +29,12 @@ yeo7 <- create_cortical_from_annotation(
   input_annot = yeo7_annots,
   atlas_name = "yeo7",
   output_dir = "data-raw",
-  tolerance = 0,
   skip_existing = TRUE,
   cleanup = FALSE
 ) |>
-  atlas_region_contextual("7Networks_0|Medial_Wall", "label")
+  atlas_region_contextual("7Networks_0|Medial_Wall", "label") |>
+  atlas_polish(keep = 0.4, pattern = context_pattern) |>
+  atlas_polish(keep = 0.1, exclude = context_pattern)
 
 print(yeo7)
 plot(yeo7)
@@ -48,11 +49,12 @@ yeo17 <- create_cortical_from_annotation(
   input_annot = yeo17_annots,
   atlas_name = "yeo17",
   output_dir = "data-raw",
-  tolerance = 0,
   skip_existing = TRUE,
   cleanup = FALSE
 ) |>
-  atlas_region_contextual("17Networks_0|Medial_Wall", "label")
+  atlas_region_contextual("17Networks_0|Medial_Wall", "label") |>
+  atlas_polish(keep = 0.4, pattern = context_pattern) |>
+  atlas_polish(keep = 0.1, exclude = context_pattern)
 
 print(yeo17)
 plot(yeo17)
