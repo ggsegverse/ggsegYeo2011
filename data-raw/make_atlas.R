@@ -21,7 +21,8 @@ fsaverage5_dir <- file.path(fs_dir, "subjects", "fsaverage5")
 
 # ── Yeo 7 Networks ──────────────────────────────────────────────
 yeo7_annots <- file.path(
-  fsaverage5_dir, "label",
+  fsaverage5_dir,
+  "label",
   c("lh.Yeo2011_7Networks_N1000.annot", "rh.Yeo2011_7Networks_N1000.annot")
 )
 
@@ -41,7 +42,8 @@ plot(yeo7)
 
 # ── Yeo 17 Networks ─────────────────────────────────────────────
 yeo17_annots <- file.path(
-  fsaverage5_dir, "label",
+  fsaverage5_dir,
+  "label",
   c("lh.Yeo2011_17Networks_N1000.annot", "rh.Yeo2011_17Networks_N1000.annot")
 )
 
@@ -63,6 +65,9 @@ plot(yeo17)
 .yeo7 <- yeo7
 .yeo17 <- yeo17
 usethis::use_data(
-  .yeo7, .yeo17,
-  overwrite = TRUE, compress = "xz", internal = TRUE
+  .yeo7,
+  .yeo17,
+  overwrite = TRUE,
+  compress = "xz",
+  internal = TRUE
 )

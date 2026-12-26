@@ -11,23 +11,25 @@ yeo17$data |> View()
 
 regions_old <- brain_regions(yeo17)
 
-regions_new <- c("Visual A",
-                 "Visual B",
-                 "Somatomotor A",
-                 "Somatomotor B",
-                 "Dorsal Attention A",
-                 "Dorsal Attention B",
-                 "Salience/VentAttn A",
-                 "Salience/VentAttn B",
-                 "Limibic A",
-                 "Limibic B",
-                 "Control A",
-                 "Control B",
-                 "Control C",
-                 "Temporal Parietal",
-                 "Default A",
-                 "Default B",
-                 "Default C")
+regions_new <- c(
+  "Visual A",
+  "Visual B",
+  "Somatomotor A",
+  "Somatomotor B",
+  "Dorsal Attention A",
+  "Dorsal Attention B",
+  "Salience/VentAttn A",
+  "Salience/VentAttn B",
+  "Limibic A",
+  "Limibic B",
+  "Control A",
+  "Control B",
+  "Control C",
+  "Temporal Parietal",
+  "Default A",
+  "Default B",
+  "Default C"
+)
 
 
 for (i in seq_along(regions_old)) {
@@ -48,10 +50,13 @@ for (j in seq_along(yeo17_3d$ggseg_3d)) {
 
 ggseg3d(atlas = yeo17_3d)
 
-usethis::use_data(yeo17, yeo17_3d,
-                  internal = FALSE,
-                  overwrite = TRUE,
-                  compress = "xz")
+usethis::use_data(
+  yeo17,
+  yeo17_3d,
+  internal = FALSE,
+  overwrite = TRUE,
+  compress = "xz"
+)
 
 
 # Make palette ----

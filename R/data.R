@@ -12,7 +12,6 @@
 #'   \doi{10.1152/jn.00338.2011}
 #'
 #' @return A [ggseg.formats::ggseg_atlas] object (cortical).
-#' @import ggseg.formats
 #' @export
 #' @examples
 #' yeo7()
