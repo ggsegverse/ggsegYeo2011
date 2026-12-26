@@ -6,21 +6,22 @@ devtools::load_all(".")
 atlas <- yeo7
 pkgname <- "ggsegYeo2011"
 
-p <- ggseg(atlas = atlas,
-           hemi = "left",
-           view = "lateral",
-           show.legend = FALSE,
-           colour = "grey30",
-           size = .2,
-           mapping = aes(fill =  region)) +
+p <- ggseg(
+  atlas = atlas,
+  hemi = "left",
+  view = "lateral",
+  show.legend = FALSE,
+  colour = "grey30",
+  size = 0.2,
+  mapping = aes(fill = region)
+) +
   scale_fill_brain2(palette = atlas$palette) +
   theme_void() +
   theme_transparent()
 
 mapply(
   sticker,
-  filename = c("man/figures/logo.svg",
-               "man/figures/logo.png"),
+  filename = c("man/figures/logo.svg", "man/figures/logo.png"),
   p_size = c(5, 15),
   MoreArgs = list(
     subplot = p,
@@ -31,7 +32,7 @@ mapply(
     s_height = 1.5,
     p_family = "mono",
     p_color = "grey30",
-    p_y = .6,
+    p_y = 0.6,
     h_fill = "white",
     h_color = "grey30"
   )

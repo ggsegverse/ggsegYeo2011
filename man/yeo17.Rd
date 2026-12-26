@@ -11,7 +11,7 @@ A \link[ggseg.formats:ggseg_atlas]{ggseg.formats::ggseg_atlas} object (cortical)
 }
 \description{
 Brain atlas for the Yeo et al. (2011) 17-network resting-state cortical
-parcellation. Contains 2D polygon geometry for \code{\link[ggseg:ggbrain]{ggseg::geom_brain()}}.
+parcellation. Contains 2D polygon geometry for \code{\link[ggseg:geom_brain]{ggseg::geom_brain()}}.
 }
 \examples{
 yeo17()
@@ -24,11 +24,11 @@ functional connectivity. \emph{Journal of Neurophysiology}, 106(3):1125-1165.
 \doi{10.1152/jn.00338.2011}
 }
 \seealso{
-Other ggseg_atlases: 
-\code{\link{yeo7}()}
+Other ggseg_atlases:
+\code{\link[=yeo7]{yeo7()}}
 
-Other cortical_atlases: 
-\code{\link{yeo7}()}
+Other cortical_atlases:
+\code{\link[=yeo7]{yeo7()}}
 }
 \concept{cortical_atlases}
 \concept{ggseg_atlases}

@@ -6,7 +6,7 @@
 \alias{ggsegYeo2011-package}
 \title{ggsegYeo2011: Yeo 2011 Atlas for the 'ggsegverse' Ecosystem}
 \description{
-\if{html}{\figure{logo.png}{options: style='float: right' alt='logo' width='120'}}
+\if{html}{\figure{logo.svg}{options: style='float: right' alt='logo' width='120'}}
 
 Yeo 2011 resting-state network atlases for the 'ggseg' ecosystem. Provides 'ggseg_atlas' objects with 2D polygon geometry for use with 'ggseg'. Includes both 7-network and 17-network parcellations.
 }
@@ -23,6 +23,7 @@ Useful links:
 
 Authors:
 \itemize{
+  \item Athanasia Mo Mowinckel \email{a.m.mowinckel@psykologi.uio.no} (\href{https://orcid.org/0000-0002-5756-0223}{ORCID})
   \item Didac Vidal-Piñeiro \email{d.v.pineiro@psykologi.uio.no} (\href{https://orcid.org/0000-0001-9997-9156}{ORCID})
 }
 
