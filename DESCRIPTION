@@ -28,7 +28,7 @@ Remotes:
     ggsegverse/ggseg,
     ggsegverse/ggseg.formats,
     ggsegverse/ggseg3d
-URL: https://github.com/ggsegverse/ggsegYeo2011
+URL: https://ggsegverse.github.io/ggsegYeo2011/, https://github.com/ggsegverse/ggsegYeo2011
 BugReports: https://github.com/ggsegverse/ggsegYeo2011/issues
 Roxygen: list(markdown = TRUE)
 Config/testthat/edition: 3
