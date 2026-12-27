@@ -4,6 +4,7 @@
   "identifier": "ggsegYeo2011",
   "description": "Yeo 2011 resting-state network atlases for the 'ggseg' ecosystem. Provides 'ggseg_atlas' objects with 2D polygon geometry for use with 'ggseg'. Includes both 7-network and 17-network parcellations.",
   "name": "ggsegYeo2011: Yeo 2011 Atlas for the 'ggsegverse' Ecosystem",
+  "relatedLink": "https://ggsegverse.github.io/ggsegYeo2011/",
   "codeRepository": "https://github.com/ggsegverse/ggsegYeo2011",
   "issueTracker": "https://github.com/ggsegverse/ggsegYeo2011/issues",
   "license": "https://spdx.org/licenses/MIT",
@@ -126,7 +127,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "3740.035KB",
+  "fileSize": "4164.363KB",
   "releaseNotes": "https://github.com/ggsegverse/ggsegYeo2011/blob/main/NEWS.md",
   "readme": "https://github.com/ggsegverse/ggsegYeo2011/blob/main/README.md",
   "contIntegration": "https://github.com/ggsegverse/ggsegYeo2011/actions/workflows/R-CMD-check.yaml"
