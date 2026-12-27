@@ -7,7 +7,7 @@
 <!-- badges: start -->
 
 [![R-CMD-check](https://github.com/ggsegverse/ggsegYeo2011/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ggsegverse/ggsegYeo2011/actions/workflows/R-CMD-check.yaml)
-[![r-universe](https://ggseg.r-universe.dev/badges/ggsegYeo2011.png)](https://ggseg.r-universe.dev/ggsegYeo2011)
+[![r-universe](https://ggsegverse.r-universe.dev/badges/ggsegYeo2011.png)](https://ggsegverse.r-universe.dev/ggsegYeo2011)
 <!-- badges: end -->
 
 This package contains dataset for plotting the Yeo 2011 cortical atlas
@@ -16,11 +16,11 @@ for ggseg.
 ## Installation
 
 We recommend installing the ggseg-atlases through the ggseg
-[r-universe](https://ggseg.r-universe.dev/ui#builds):
+[r-universe](https://ggsegverse.r-universe.dev/#builds):
 
 ``` r
 options(repos = c(
-  ggseg = "https://ggseg.r-universe.dev",
+  ggsegverse = "https://ggsegverse.r-universe.dev",
   CRAN = "https://cloud.r-project.org"
 ))
 
