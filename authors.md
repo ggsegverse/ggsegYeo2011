@@ -15,12 +15,12 @@ Source:
 
 Mowinckel A, Vidal-Piñeiro D (2026). *ggsegYeo2011: Yeo 2011 Atlas for
 the 'ggsegverse' Ecosystem*. R package version 3.0.0,
-<https://github.com/ggsegverse/ggsegYeo2011>.
+<https://ggsegverse.github.io/ggsegYeo2011/>.
 
     @Manual{,
       title = {ggsegYeo2011: Yeo 2011 Atlas for the 'ggsegverse' Ecosystem},
       author = {Athanasia Mo Mowinckel and Didac Vidal-Piñeiro},
       year = {2026},
       note = {R package version 3.0.0},
-      url = {https://github.com/ggsegverse/ggsegYeo2011},
+      url = {https://ggsegverse.github.io/ggsegYeo2011/},
     }
