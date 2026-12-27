@@ -31,6 +31,7 @@ pak::pak("ggsegverse/ggsegYeo2011")
 ``` r
 
 library(ggseg)
+library(ggseg.formats)
 library(ggsegYeo2011)
 
 plot(yeo7())
