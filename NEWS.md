@@ -1,3 +1,7 @@
+# ggsegYeo2011 3.0.1
+
+- The package describes itself as part of the ggsegverse
+
 # ggsegYeo2011 3.0.0
 
 * `yeo7` and `yeo17` are rebuilt with the current ggseg.extra pipeline as S7
