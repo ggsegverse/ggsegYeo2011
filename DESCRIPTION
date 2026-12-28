@@ -1,6 +1,6 @@
 Package: ggsegYeo2011
 Title: Yeo 2011 Atlas for the 'ggsegverse' Ecosystem
-Version: 3.0.0
+Version: 3.0.1
 Authors@R: c(person("Athanasia Mo", "Mowinckel",
                     email = "a.m.mowinckel@psykologi.uio.no",
                     role = c("aut", "cre"),
@@ -9,7 +9,7 @@ Authors@R: c(person("Athanasia Mo", "Mowinckel",
                     email = "d.v.pineiro@psykologi.uio.no",
                     role = c("aut"),
                     comment = c(ORCID = "0000-0001-9997-9156")))
-Description: Yeo 2011 resting-state network atlases for the 'ggseg' ecosystem.
+Description: Yeo 2011 resting-state network atlases for the 'ggsegverse' ecosystem.
     Provides 'ggseg_atlas' objects with 2D polygon geometry for use with 'ggseg'.
     Includes both 7-network and 17-network parcellations.
 License: MIT + file LICENSE
