@@ -8,7 +8,7 @@
   "codeRepository": "https://github.com/ggsegverse/ggsegYeo2011",
   "issueTracker": "https://github.com/ggsegverse/ggsegYeo2011/issues",
   "license": "https://spdx.org/licenses/MIT",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "programmingLanguage": {
     "@type": "ComputerLanguage",
     "name": "R",
@@ -127,7 +127,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "4166.411KB",
+  "fileSize": "4197.947KB",
   "releaseNotes": "https://github.com/ggsegverse/ggsegYeo2011/blob/main/NEWS.md",
   "readme": "https://github.com/ggsegverse/ggsegYeo2011/blob/main/README.md",
   "contIntegration": "https://github.com/ggsegverse/ggsegYeo2011/actions/workflows/R-CMD-check.yaml"
